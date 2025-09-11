@@ -4,13 +4,13 @@
 This repository contains the code and resources anomaly detection in business processes using generative AI. The goal of this project is to enhance fraud detection, streamline audit processes, and improve operational efficiency using generative AI.
 
 ## Project Overview
-### Business Problem
+### Problem
 Expense reimbursement fraud accounts for a significant portion of asset misappropriation cases, presenting challenges for timely detection and significant financial losses. This project aims to address these challenges by leveraging generative AI to detect anomalies in transactional data, providing actionable insights for non-technical personnel.
 
 ### Benefits
-- **Management**: Empowers management with actionable intelligence to mitigate risks proactively.
-- **T&E Team**: Streamlines the process of reviewing and approving expenses, ensuring policy compliance.
-- **Internal Auditors**: Enhances the audit process by effectively identifying potential fraud and policy deviations.
+-  Empowers management with actionable intelligence to mitigate risks proactively.
+-  Streamlines the process of reviewing and approving expenses, ensuring policy compliance.
+- Enhances the audit process by effectively identifying potential fraud and policy deviations.
 
 ## Project Workflow
 The project follows a structured workflow from data cleaning to the deployment of the anomaly detection model. Below is a high-level overview of the steps involved:
